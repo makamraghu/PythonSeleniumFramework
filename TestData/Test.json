@@ -1,0 +1,10 @@
+{
+  "SanityTestData": [
+    {
+      "Browser": "Chrome",
+      "url": "https://rahulshettyacademy.com/seleniumPractise/#/",
+      "UserName": "Test1",
+      "Password": "fdafa"
+    }
+  ]
+}

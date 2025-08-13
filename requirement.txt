@@ -1,0 +1,25 @@
+#install pytest
+pip install pytest
+pip install pytest-html
+
+
+#Execute all testcases in package
+py.test
+
+#to get all necessary information v stantds for verbose
+py.test -v
+
+#to print console logs s stands to print console logs
+py.test -v -s
+
+#to execute only specific test file
+py.test -v -s test_file.py
+
+#to execute only specific name of test function - k stands for method name execution
+py.test -k <test_function_name>
+
+#to execute smoke or regression test cases -m stands for mark
+py.test -m smoke
+
+
+
